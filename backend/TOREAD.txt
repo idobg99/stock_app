@@ -1,0 +1,30 @@
+idea for the app
+
+users can enter goals for a specific stock - in what price they want to invest/leave and the graph will show that
+
+users can add preditions of their own, maybe create a game like environment that has a leader board, points for close predictions - then from this predictions create a general prediction that avarege everyone based on their points - for best users the prediction will be more meaningful
+
+maybe add several types of predictions  - specific date and price (scoring based of closeness)
+					  will the stock go up or down
+					  will the app shift drastically
+
+
+add to client a page that show the most looked up stocks
+show accuracies for each of the predictions
+
+
+
+#TODO#
+
+add register page
+make a price tag on the graph in all stocks and in predict stock
+add checks that user is logged in (jwt token exist) for the favorites (and everything else)
+add search for stock names and symbols - make this better
+cache the favorites data client side
+add data from users predictions for the stock
+add maybe additional data for the stock - articles and things like that
+
+
+make it more gamble like - maybe do something like types of bets - will go up or down, how much
+stuff like that - give points for that - or make it so that usrs will be able to gamble on their
+points

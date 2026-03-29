@@ -1,0 +1,33 @@
+.profile-stocks-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 graphs per row */
+  gap: 2rem;
+  justify-items: center;
+  width: 100%;
+}
+
+.profile-select-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 0.7rem;
+}
+
+.profile-select {
+  padding: 6px 16px; /* a tiny bit smaller */
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(90deg, #FFD966 0%, #C2B280 100%); /* softer gold */
+  color: #222;
+  font-size: 0.98rem; /* a tiny bit smaller */
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+  outline: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.profile-select:hover,
+.profile-select:focus {
+  background: linear-gradient(90deg, #C2B280 0%, #FFD966 100%);
+}

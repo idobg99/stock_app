@@ -1,0 +1,106 @@
+.allstocks-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  width: 100%;
+  box-sizing: border-box;
+  margin-left: 30px;
+}
+
+.allstocks-title {
+  text-align: center;
+  margin-bottom: 1.8rem;
+  font-size: 2.3rem;
+  font-weight: bold;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.allstocks-form {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  margin-bottom: 1.8rem;
+}
+
+.allstocks-input {
+  background: #444;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 16px;
+  margin-left: 8px;
+  font-size: 1.08rem;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+  width: 200px;
+}
+
+.allstocks-button {
+  background: linear-gradient(90deg, #FFD700 0%, #B8860B 100%);
+  color: #222;
+  border: none;
+  border-radius: 14px;
+  padding: 12px 32px;
+  font-weight: bold;
+  font-size: 1.13rem;
+  cursor: pointer;
+  margin-left: 1rem;
+  transition: background 0.2s, color 0.2s;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+}
+
+.allstocks-button:hover {
+  background: linear-gradient(90deg, #B8860B 0%, #FFD700 100%);
+  color: #222;
+}
+
+.allstocks-error {
+  color: #ff5252;
+  font-size: 1.08rem;
+  margin-bottom: 1.2rem;
+  text-align: center;
+  width: 100%;
+}
+
+.allstocks-info {
+  color: #fff;
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 1.05rem;
+}
+
+.allstocks-chart-container {
+  width: 800px;
+  height: 420px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.allstocks-subtitle {
+  font-size: 1.35rem;
+  color: #fff;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.allstocks-table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: #222;
+  color: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.25);
+  min-width: 600px;
+  font-size: 1.25rem;
+  max-width: 90vw;
+}
+
+.allstocks-table th, .allstocks-table td {
+  padding: 16px 38px;
+  text-align: center;
+}
